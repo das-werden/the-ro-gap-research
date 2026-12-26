@@ -1,6 +1,6 @@
 # Research map
 
-These 16 statements are indexed by their supporting notes. The claims document proposed arguments within their stated models. Only the reported numerical citation was checked against the corresponding published passage. The source summary and the paper describe the same study.
+These 22 statements are indexed by their supporting notes. The claims document proposed arguments within their stated models. Only the reported numerical citation was checked against the corresponding published passage. The source summary and the paper describe the same study.
 
 [Return to the overview](README.md) · [Research journal](JOURNAL.md) · [Full index and relations](research-index.json)
 
@@ -132,6 +132,54 @@ Cagnetta et al. v3 report γ of 0.325 ± 0.003 and 0.265 ± 0.016 respectively. 
 
 [Read the argument](notes/08-sources.md)
 
+## Independent rates in a synthetic language
+
+The entropy tail, endpoint rank and extra rank can vary independently. A geometric reveal level sets the first rate. Uniform calibration bounds force the endpoint rank and the simultaneous rank at a crossing.
+
+**Scope.** Dyadic nested context, fixed-feature single head, binary answer loss, continuous monotone path from zero and score-rank units.
+
+[Read the argument](notes/09-synthetic-languages.md)
+
+## A matched control isolates the effect on the exponent
+
+The coupled frontier has exponent λ / max(ρ, ω). Removing a coupling on three-key examples preserves entropy and the endpoint while changing the exponent to λ / ρ. Cases C and D share the entire coupled frontier for all budgets that afford a first scale.
+
+**Scope.** The exact first construction with resolution fixed along each path. The exponent is asymptotic and the curves are staircases.
+
+[Read the argument](notes/09-synthetic-languages.md)
+
+## Sparse features and a contraction still give the transition
+
+A trace argument separates the endpoint exponent λ / ρ and the coupled path exponent λ / max(ρ, ω) under bounded feature norms.
+
+**Scope.** Modified grammar with a score matrix of operator norm at most one. Exact finite-budget equality of C and D is not asserted here.
+
+[Read the argument](notes/10-bounded-features.md)
+
+## Temporary activity can cost zero additional rank
+
+If r − 1 ≥ 4b, groups of four permanent coordinates can each accommodate one temporary coordinate while remaining at rank four. The minimum exact peak equals the minimum exact endpoint.
+
+**Scope.** Sparse tests with unobserved cross terms. Approximate thresholds have a weaker subleading bound.
+
+[Read the argument](notes/10-bounded-features.md)
+
+## The raw language does not determine the capacity rates
+
+Giving a different parser the index lookup changes both the exact endpoint and peak ranks to one while leaving all conditional entropies unchanged.
+
+**Scope.** A counterexample with a stronger frozen feature rule. Parser cost is outside the rank budget.
+
+[Read the argument](notes/09-synthetic-languages.md)
+
+## Endpoint rank depends on the success tolerance
+
+The difference between exact and matched-tolerance endpoint rank is of order n^(ρ − λ/2) when ρ > λ/2, and zero when ρ ≤ λ/2.
+
+**Scope.** Sparse contraction grammar, fixed positive rates and fixed tolerance fraction. This effect concerns endpoint approximation.
+
+[Read the argument](notes/10-bounded-features.md)
+
 ## Open questions and prior approaches
 
 ### Borrow and return training for compression
@@ -156,4 +204,4 @@ Positive gap examples establish possibility in restricted models. How much of re
 
 ### Controlled synthetic language families
 
-Proposed next theory question. Can language families vary information decay, endpoint cost and additional peak cost independently? Cases A through D are targets for comparison only. Their realization is open. No experiments have been run.
+The first construction realizes the four proposed cases in score-rank units. The bounded-feature version gives the same exponents. The next question is whether an optimizer or curriculum can bypass the geometric obstruction while preserving the endpoint task.

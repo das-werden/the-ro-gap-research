@@ -36,7 +36,7 @@
       "id": "S_SCALING",
       "path": "notes/02-scaling.md",
       "title": "The RO gap and scaling laws",
-      "sha256": "7cdef2506fc56ef16909175638995497f32af6067840e636b844e48ab48f5c30",
+      "sha256": "4c188a5f1b700bf26e83ab1d4e6603333f31492d5b1f2880b7e31b2007089058",
       "description": "Relates inverse curves, a conditional exponent and skill scheduling to distinguishable and indistinguishable scaling mechanisms.",
       "keywords": [
         "scaling law",
@@ -146,6 +146,37 @@
         "sources",
         "arXiv"
       ]
+    },
+    {
+      "id": "S_LANGUAGE",
+      "path": "notes/09-synthetic-languages.md",
+      "title": "A synthetic language that separates three scaling rates",
+      "description": "A finite-alphabet conditional language with independent entropy, endpoint and peak overhead exponents. Includes an exact loss frontier and a one-symbol control.",
+      "keywords": [
+        "RO gap",
+        "synthetic language",
+        "identification",
+        "binary lookup",
+        "coupling",
+        "λ",
+        "ρ",
+        "ω"
+      ],
+      "sha256": "533389a8d3a4626ce360e4a37f0b96f51b8fb1952dd1c80277f5a2cdaabc98a0"
+    },
+    {
+      "id": "S_BOUNDED",
+      "path": "notes/10-bounded-features.md",
+      "title": "What survives with bounded features?",
+      "description": "A sparse feature model with a contraction constraint and a constructive example of temporary activations that share rank.",
+      "keywords": [
+        "operator norm",
+        "rank sharing",
+        "lower bound",
+        "trace",
+        "sparse inputs"
+      ],
+      "sha256": "9cbae0d1bb43ce6ee408831f1abbc95dfe17ab26aee45f86f3860d1927558bb0"
     }
   ],
   "claims": {
@@ -244,6 +275,42 @@
       "statement": "Cagnetta et al. v3 report γ of 0.325 ± 0.003 and 0.265 ± 0.016 respectively. The numbers are external fits. Equating γ to our λ requires further assumptions.",
       "scope": "ArXiv 2602.07488v3, Figure 2 and equations 11–12. Limited source check only.",
       "use_status": "checked"
+    },
+    "C_LANGUAGE": {
+      "title": "Independent rates in a synthetic language",
+      "statement": "The entropy tail, endpoint rank and extra rank can vary independently. A geometric reveal level sets the first rate. Uniform calibration bounds force the endpoint rank and the simultaneous rank at a crossing.",
+      "scope": "Dyadic nested context, fixed-feature single head, binary answer loss, continuous monotone path from zero and score-rank units.",
+      "use_status": "needs_check"
+    },
+    "C_CONTROL": {
+      "title": "A matched control isolates the effect on the exponent",
+      "statement": "The coupled frontier has exponent λ / max(ρ, ω). Removing a coupling on three-key examples preserves entropy and the endpoint while changing the exponent to λ / ρ. Cases C and D share the entire coupled frontier for all budgets that afford a first scale.",
+      "scope": "The exact first construction with resolution fixed along each path. The exponent is asymptotic and the curves are staircases.",
+      "use_status": "needs_check"
+    },
+    "C_BOUNDED": {
+      "title": "Sparse features and a contraction still give the transition",
+      "statement": "A trace argument separates the endpoint exponent λ / ρ and the coupled path exponent λ / max(ρ, ω) under bounded feature norms.",
+      "scope": "Modified grammar with a score matrix of operator norm at most one. Exact finite-budget equality of C and D is not asserted here.",
+      "use_status": "needs_check"
+    },
+    "C_SHARING": {
+      "title": "Temporary activity can cost zero additional rank",
+      "statement": "If r − 1 ≥ 4b, groups of four permanent coordinates can each accommodate one temporary coordinate while remaining at rank four. The minimum exact peak equals the minimum exact endpoint.",
+      "scope": "Sparse tests with unobserved cross terms. Approximate thresholds have a weaker subleading bound.",
+      "use_status": "needs_check"
+    },
+    "C_PARSER": {
+      "title": "The raw language does not determine the capacity rates",
+      "statement": "Giving a different parser the index lookup changes both the exact endpoint and peak ranks to one while leaving all conditional entropies unchanged.",
+      "scope": "A counterexample with a stronger frozen feature rule. Parser cost is outside the rank budget.",
+      "use_status": "needs_check"
+    },
+    "C_TOLERANCE": {
+      "title": "Endpoint rank depends on the success tolerance",
+      "statement": "The difference between exact and matched-tolerance endpoint rank is of order n^(ρ − λ/2) when ρ > λ/2, and zero when ρ ≤ λ/2.",
+      "scope": "Sparse contraction grammar, fixed positive rates and fixed tolerance fraction. This effect concerns endpoint approximation.",
+      "use_status": "needs_check"
     }
   },
   "ideas_and_questions": {
@@ -275,7 +342,7 @@
     "I_LANG": {
       "kind": "idea",
       "title": "Controlled synthetic language families",
-      "text": "Proposed next theory question. Can language families vary information decay, endpoint cost and additional peak cost independently? Cases A through D are targets for comparison only. Their realization is open. No experiments have been run."
+      "text": "The first construction realizes the four proposed cases in score-rank units. The bounded-feature version gives the same exponents. The next question is whether an optimizer or curriculum can bypass the geometric obstruction while preserving the endpoint task."
     }
   },
   "papers": {
@@ -614,6 +681,102 @@
       "target": "Q_IDENTIFY",
       "relation": "related",
       "reason": "Possible next direction for further work."
+    },
+    {
+      "source": "S_LANGUAGE",
+      "target": "C_LANGUAGE",
+      "relation": "supports",
+      "reason": "The note supplies the construction and argument within its stated model."
+    },
+    {
+      "source": "S_LANGUAGE",
+      "target": "C_CONTROL",
+      "relation": "supports",
+      "reason": "The note supplies the construction and argument within its stated model."
+    },
+    {
+      "source": "S_BOUNDED",
+      "target": "C_BOUNDED",
+      "relation": "supports",
+      "reason": "The note supplies the construction and argument within its stated model."
+    },
+    {
+      "source": "S_BOUNDED",
+      "target": "C_SHARING",
+      "relation": "supports",
+      "reason": "The note supplies the construction and argument within its stated model."
+    },
+    {
+      "source": "S_LANGUAGE",
+      "target": "C_PARSER",
+      "relation": "supports",
+      "reason": "The note supplies the construction and argument within its stated model."
+    },
+    {
+      "source": "S_BOUNDED",
+      "target": "C_TOLERANCE",
+      "relation": "supports",
+      "reason": "The note supplies the construction and argument within its stated model."
+    },
+    {
+      "source": "C_PARSER",
+      "target": "C_RATES",
+      "relation": "related",
+      "reason": "Capacity rates are relative to a fixed feature rule."
+    },
+    {
+      "source": "C_TOLERANCE",
+      "target": "C_WITNESS",
+      "relation": "related",
+      "reason": "A constant-diagonal projector is a smaller witness for the approximate target."
+    },
+    {
+      "source": "C_LANGUAGE",
+      "target": "Q_IDENTIFY",
+      "relation": "related",
+      "reason": "Gives three independent controls under a common tolerance."
+    },
+    {
+      "source": "C_LANGUAGE",
+      "target": "C_RATES",
+      "relation": "related",
+      "reason": "Realizes the three matched doubling diagnostics."
+    },
+    {
+      "source": "C_LANGUAGE",
+      "target": "C_BARRIER",
+      "relation": "related",
+      "reason": "Extends a three-key barrier to growing dimensions with uniform error bounds."
+    },
+    {
+      "source": "C_CONTROL",
+      "target": "C_AMBIGUITY",
+      "relation": "related",
+      "reason": "Upgrades equality of two exponents to equality of two finite-budget curves."
+    },
+    {
+      "source": "C_CONTROL",
+      "target": "I_LANG",
+      "relation": "related",
+      "reason": "Compares a matched pair that differs in a coupling symbol."
+    },
+    {
+      "source": "C_BOUNDED",
+      "target": "C_CONTROL",
+      "relation": "related",
+      "reason": "Tests the exponent result under different norm assumptions."
+    },
+    {
+      "source": "C_SHARING",
+      "target": "C_SOFT",
+      "relation": "related",
+      "reason": "Both examples show why the number of temporary tasks alone cannot determine peak cost."
+    },
+    {
+      "source": "C_LANGUAGE",
+      "target": "Q_UNIVERSAL",
+      "relation": "related",
+      "reason": "A geometric possibility in a controlled language leaves LLM attribution unresolved."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Research journal
 
-Three retrospective entries from Pika Research Loop. Each is a synthesis of prior theoretical work with no attached empirical or formal verification. The Pika status for all three is `inconclusive`.
+The first three Pika Research Loop entries are retrospective. [R0004](#r0004) develops the synthetic language family. All four have Pika status `inconclusive` because no executable verification was supplied. The two new notes contain mathematical arguments for review.
 
 [Overview](README.md) · [Claim map](MAP.md)
 
@@ -33,3 +33,17 @@ Three retrospective entries from Pika Research Loop. Each is a synthesis of prio
 **Limits.** A power law by itself cannot distinguish the two costs. A monotone path threshold and the width used by a named optimizer need separate evidence. The cited entropy fits do not identify the three rates.
 
 **Next question.** Can we define theoretical language families whose information tail, required endpoint width and additional peak width can be varied independently? Resume at cases C and D before considering empirical work.
+
+## R0004
+
+Can a synthetic conditional language vary λ, ρ and ω independently and isolate the effect of the RO gap on the scaling law?
+
+**Working hypothesis.** At a common conditional-entropy target, a fixed feature rule can separate λ, ρ and ω. A matched change to a three-key question can remove the extra path width while preserving endpoint rank and conditional entropy. Only ω > ρ should change the asymptotic exponent.
+
+**Approach.** Use the geometric route in R0001 and the matched thresholds in R0003. Specify a nested population with a delayed indexed sign and two address sets. Prove a size-uniform bound on arbitrary score matrices using random calibration questions. Compare a constructive path to a necessary crossing and invert the resulting rank thresholds. Then limit feature norms and matrix operator norm and check which conclusions survive. This is an analytical argument with no training data or numerical fit.
+
+**Findings.** In [the synthetic language proof](notes/09-synthetic-languages.md), `Hₙ − H∞ = A n^(−λ)`, `Rₙ = ceil(n^ρ)`, and `Bₙ = g ceil(n^ω)` for g in {0,1}. At any budget that affords a first scale the best excess is A times 2^(−λK), where K is the largest affordable dyadic level. Cases C and D have the same coupled curve. Removing the coupling changes C from 0.15 to 0.30 and leaves D at 0.15. The companion [bounded-feature proof](notes/10-bounded-features.md) derives the same exponents using sparse probes and contractions. Four permanent coordinates per auxiliary address, plus a separate control coordinate, suffice to absorb the exact temporary cost in that variant. These are working arguments, with detailed proofs in the two notes.
+
+**Limits.** A nonzero temporary activation can share an existing direction. Only a matched minimum peak minus minimum endpoint isolates the rank cost. Both proofs use a designated answer position, a fixed parser, one fixed context per path, a specified initialization and a restricted class of paths. Score rank, dense parameter count and the cost of an optimizer differ.
+
+**Next question.** Can the result be extended to an explicit learning rule with a nondegenerate initialization, or can a change of representation or curriculum bypass the crossing? Keep the controlled prediction population and endpoint witness fixed.

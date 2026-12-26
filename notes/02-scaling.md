@@ -48,7 +48,7 @@ A rescaling $k'=ck$ changes all three rates together. Fix a physical or operatio
 
 ## Why a fitted exponent cannot identify the cause
 
-The parameter choices below are illustrations for proposed synthetic families. They are neither fitted values nor claims that matching language generators have been constructed.
+These illustrative cases motivated the [synthetic construction](09-synthetic-languages.md), which realizes all four in score-rank units. No parameters were fitted to training data.
 
 | Case | $\lambda$ | $\rho$ | $\omega$ | Predicted $\alpha$ |
 |---|---:|---:|---:|---:|
@@ -77,4 +77,4 @@ The gain schedule matters just as much as the peak schedule. Exponentially small
 
 ## The unresolved link
 
-A convincing explanation needs an independently defined level of information, an endpoint obstruction or witness, and a learning obstruction or witness at matching loss. The proposed next comparison is to vary these rates separately in controlled theoretical language families. The table records the intended contrasts. No generator, training result, asymptotic fit or conclusion about the dominant mechanism in present LLMs is claimed.
+A convincing explanation needs an independently defined level of information, an endpoint obstruction or witness, and a learning obstruction or witness at matching loss. The [first construction](09-synthetic-languages.md) now gives these ingredients in a fixed-feature model. A [sparse variant](10-bounded-features.md) obtains the same transition with bounded norms. The extension to learned features, actual optimizers and observed LLM scaling remains open.
