@@ -1,0 +1,619 @@
+{
+  "format": "Public research index, reading edition",
+  "scope": "Theory and source locators. No training runs or independent proof review.",
+  "files": [
+    {
+      "id": "S_DECISIONS",
+      "path": "notes/00-decisions.md",
+      "title": "How the research question changed",
+      "sha256": "c66589aaf64e4ddafe9ca16d4025ca9184ce1f38312c9bd24c82c7ae24ad01e7",
+      "description": "A history of the research question from lifting and exact compression to the contribution of learning costs to scaling.",
+      "keywords": [
+        "scope",
+        "research priority",
+        "history",
+        "compression"
+      ]
+    },
+    {
+      "id": "S_IDENTIFY",
+      "path": "notes/01-identification.md",
+      "title": "Separating representation from learning",
+      "sha256": "f9f4468e9a7eb2baaab61a6d88ef989b065029b329ce43209eb7c1b9b68b186d",
+      "description": "Defines endpoint, path and algorithm capacities, three doubling ratios, witness bounds and the restricted softmax rank test.",
+      "keywords": [
+        "lambda",
+        "rho",
+        "omega",
+        "λ ρ ω",
+        "representation",
+        "learning",
+        "conditional entropy",
+        "rank"
+      ]
+    },
+    {
+      "id": "S_SCALING",
+      "path": "notes/02-scaling.md",
+      "title": "The RO gap and scaling laws",
+      "sha256": "7cdef2506fc56ef16909175638995497f32af6067840e636b844e48ab48f5c30",
+      "description": "Relates inverse curves, a conditional exponent and skill scheduling to distinguishable and indistinguishable scaling mechanisms.",
+      "keywords": [
+        "scaling law",
+        "overhead multiplier",
+        "skill scheduling",
+        "exponent",
+        "RO gap"
+      ]
+    },
+    {
+      "id": "S_HEAD",
+      "path": "notes/03-head.md",
+      "title": "One attention head and one spare dimension",
+      "sha256": "3922ce91f34c2428ac94b9103b4f92fa3a968ee139b7aec8c482b2c8ccc4843e",
+      "description": "Gives the lifted gradient, a descending perturbation, distinct return criteria and the integrated two-coordinate exchange.",
+      "keywords": [
+        "lifted gradient",
+        "attention",
+        "rank",
+        "lossless return",
+        "Schur complement"
+      ]
+    },
+    {
+      "id": "S_CURVATURE",
+      "path": "notes/04-curvature.md",
+      "title": "What curvature can certify in advance",
+      "sha256": "ee68077146f4017991a0ca2ba3418a311d240848646dec3e0ae20bb4412b43d9",
+      "description": "Derives an attention curvature bound, a local enclosure and an endpoint test for a descending swap.",
+      "keywords": [
+        "Hessian",
+        "third derivative",
+        "curvature",
+        "Newton decrement",
+        "KL divergence",
+        "descent"
+      ]
+    },
+    {
+      "id": "S_RANK",
+      "path": "notes/05-rank-barriers.md",
+      "title": "Rank barriers and counterexamples",
+      "sha256": "b95ef75a5c7d67a77e406173d508b76b1e7da6398eeeb1a48504893b9adaf88a",
+      "description": "Preserves a two-key upper bound, a rank-one trap, a three-key obstruction and a finite-order derivative ambiguity.",
+      "keywords": [
+        "counterexample",
+        "rank barrier",
+        "temporary dimension",
+        "permanent dimension",
+        "local minimum",
+        "three keys"
+      ]
+    },
+    {
+      "id": "S_GRAPH",
+      "path": "notes/06-dependencies.md",
+      "title": "Dependencies and synchronized replacements",
+      "sha256": "7fb82c2ab350c0d7f759bd9faa116879d4996677a093c7e5a47415b5b62f8a28",
+      "description": "Contrasts hard component synchronization, critical random graph estimates and a soft reversible scheduling model.",
+      "keywords": [
+        "percolation",
+        "dependencies",
+        "random graph",
+        "soft penalties",
+        "phase transition"
+      ]
+    },
+    {
+      "id": "S_TRAINING",
+      "path": "notes/07-training.md",
+      "title": "Borrow and return training proposal",
+      "sha256": "1136cb6a5fc15766da0f37a60d8ef2dc79976aa2d10e6c27ed092894ae63e6f8",
+      "description": "Retains the historical gated exchange, its conditional descent test and the assumptions behind one-third parameter savings.",
+      "keywords": [
+        "training",
+        "SwiGLU",
+        "compression",
+        "33 percent",
+        "Gram matrix",
+        "gates"
+      ]
+    },
+    {
+      "id": "S_PAPERS",
+      "path": "notes/08-sources.md",
+      "title": "Reading list and source boundaries",
+      "sha256": "0aaaf925fea672572d56e6e9a15b6cbb143b200e1177f871bda3ac7ce0527464",
+      "description": "Connects seven arXiv papers with the research questions and locates two reported context exponents in a versioned source.",
+      "keywords": [
+        "literature",
+        "Cagnetta",
+        "softmax",
+        "optimizer",
+        "entropy",
+        "scaling"
+      ]
+    },
+    {
+      "id": "S_BIB",
+      "path": "notes/references.bib",
+      "title": "Bibliographic records for the seven cited papers",
+      "sha256": "7c24bed58d92600a09f6eec5ae4ede2b2ac8aebd85312dc1b440c744047f7a95",
+      "description": "Portable BibTeX metadata for the seven retained arXiv locators, with a version pin for the numerical citation.",
+      "keywords": [
+        "BibTeX",
+        "bibliography",
+        "sources",
+        "arXiv"
+      ]
+    }
+  ],
+  "claims": {
+    "C_WITNESS": {
+      "title": "Separating representation from learning with a witness",
+      "statement": "A feasible same-size model that meets the target proves that the target fits. Its improvement over a trained model lower-bounds that run’s shortfall from the class optimum. A failed search cannot give the converse bound.",
+      "scope": "Same family, task, weights, loss and capacity. No algorithm-wide conclusion.",
+      "use_status": "needs_check"
+    },
+    "C_READOUT": {
+      "title": "Exact readout rank and equal entropy",
+      "statement": "For a positive conditional table with free context states and a shared bias-free linear readout, minimum exact width equals the rank of row-centered log probabilities. Equal entropy need not imply equal rank.",
+      "scope": "Finite table. A KL lower bound additionally requires the stated probability floors.",
+      "use_status": "needs_check"
+    },
+    "C_RATES": {
+      "title": "Three rates on a shared scale",
+      "statement": "λ measures decay of unresolved information, ρ growth of permanent capacity and ω growth of positive extra peak cost. Doubling ratios require matched targets and a fixed scale.",
+      "scope": "Operational definitions only. The cost of an algorithm and a monotone path can differ.",
+      "use_status": "needs_check"
+    },
+    "C_SLOPE": {
+      "title": "Scaling law exponent under an additive capacity model",
+      "statement": "If residual and cost rates are exponential on a shared difficulty axis and the affordable level controls loss, the predicted exponent is λ/max(ρ,ω).",
+      "scope": "Conditional model, with positive dominant cost growth and fixed units. No universal LLM claim.",
+      "use_status": "hypothesis"
+    },
+    "C_AMBIGUITY": {
+      "title": "One exponent can have two causes",
+      "statement": "The illustrative cases C and D both predict 0.15 but exchange the dominant cost. A loss-versus-size curve alone does not identify all three rates.",
+      "scope": "The conditional common-scale model. These cases are illustrations, not measured values.",
+      "use_status": "needs_check"
+    },
+    "C_MULTIPLIER": {
+      "title": "A bounded overhead changes the level of a power law",
+      "statement": "A uniformly bounded peak-to-endpoint cost multiplier preserves an existing power exponent under matched targets. Finite-size costs may still be substantial.",
+      "scope": "Requires uniform control in the asymptotic regime and common excess-loss floor.",
+      "use_status": "needs_check"
+    },
+    "C_ESCAPE": {
+      "title": "Lifted gradient escape in one attention head",
+      "statement": "For a stationary factorization with nonzero free-matrix gradient, a signed singular-vector column pair gives a local descending perturbation.",
+      "scope": "Fixed features and masks, bounded second derivative near the start. No general guarantee of convergence or return.",
+      "use_status": "needs_check"
+    },
+    "C_RETURN": {
+      "title": "Lossless return needs an endpoint witness",
+      "statement": "Preserving the score matrix with the correct normalization and the value path preserves the map in real arithmetic. A zero crossing need not remove a signed component at the optimum.",
+      "scope": "Fixed head, stated feature and bias assumptions. Loss equality is weaker than map equality.",
+      "use_status": "needs_check"
+    },
+    "C_HESSIAN": {
+      "title": "Integrated curvature and the Hessian",
+      "statement": "Third derivatives can bound the error of a local exchange estimate. A separate KL inequality can certify descent to a specified low-rank endpoint.",
+      "scope": "Affine readout, fixed keys and values, positive local Hessian for the enclosure, and the other stated conditions.",
+      "use_status": "needs_check"
+    },
+    "C_TRAP": {
+      "title": "A strict rank-one trap can need rank two",
+      "statement": "For the two-by-two score loss at τ=1, a rank-one optimum is reachable from a strict rank-one local minimum by a rank-two descending path. At other τ in (0,2) the unique optimum has rank two.",
+      "scope": "Constructed soft targets and score coordinates. Geometric path definition.",
+      "use_status": "needs_check"
+    },
+    "C_BARRIER": {
+      "title": "Rank barriers can reach the ambient dimension",
+      "statement": "Two-key common-realizability gives a sum-of-endpoint-ranks upper bound. A three-key construction with rank-one endpoints can require full rank on every allowed path.",
+      "scope": "Fixed dimension, large finite anchor weights and nonincreasing paths from the specified start.",
+      "use_status": "needs_check"
+    },
+    "C_LOCAL": {
+      "title": "A local Hessian cannot determine the peak in general",
+      "statement": "Matched loss derivatives to any fixed finite order can coexist with different path-rank requirements in the constructed family.",
+      "scope": "The number of keys may grow with derivative order. Path certificates can use nonlocal information.",
+      "use_status": "needs_check"
+    },
+    "C_GRAPH": {
+      "title": "When a dependency graph predicts spare width",
+      "statement": "In the synchronized block replacement model the largest connected component sets the spare width. The critical branching tail scales as the inverse square root of spare budget under the cutoff model.",
+      "scope": "Exact anchors or sufficiently strong weights for each fixed graph. The tail is for equal gains and a spare budget.",
+      "use_status": "needs_check"
+    },
+    "C_SOFT": {
+      "title": "Reversible donor swaps can remove a graph barrier",
+      "statement": "If total donor reward covers the coupling penalty at all times, one reversible donor plus one coupled swap can suffice in the scheduling model.",
+      "scope": "Soft bounded penalties, continuous reversible donors, additive total loss and the stated resource accounting.",
+      "use_status": "needs_check"
+    },
+    "C_THIRD": {
+      "title": "What the one-third compression estimate assumes",
+      "statement": "Halving the width of blocks responsible for two thirds of the parameters saves one third under linear width accounting. This is an illustration, not a general upper limit or observed rate.",
+      "scope": "Parameter budget only. Endpoint deletion does not establish compressibility of an existing LLM.",
+      "use_status": "needs_check"
+    },
+    "C_GAMMA": {
+      "title": "Reported entropy decay fits in TinyStories and WikiText",
+      "statement": "Cagnetta et al. v3 report γ of 0.325 ± 0.003 and 0.265 ± 0.016 respectively. The numbers are external fits. Equating γ to our λ requires further assumptions.",
+      "scope": "ArXiv 2602.07488v3, Figure 2 and equations 11–12. Limited source check only.",
+      "use_status": "checked"
+    }
+  },
+  "ideas_and_questions": {
+    "A_TRAIN": {
+      "kind": "attempt",
+      "title": "Borrow and return training for compression",
+      "text": "Historical proposal. Interpolate an old and new SwiGLU block and remove the old block at zero gate. The conditional descent test needs a good candidate and a segment smoothness bound. No general candidate-existence result was obtained. The focus shifted to scaling. No training was run."
+    },
+    "A_CURVE": {
+      "kind": "attempt",
+      "title": "Why reading three rates from one loss curve fails",
+      "text": "Cases A and B agree on the exponent. Cases C and D agree as well despite opposite bottlenecks. Retain the ambiguity. Reopen when independent capacity bounds are available."
+    },
+    "I_HYP": {
+      "kind": "idea",
+      "title": "The three original compression hypotheses",
+      "text": "Large exact compression of existing models, limits on such compression, and training with borrowed dimensions were proposed. None is established for present LLMs. The second idea bundled compressibility with indefinite scaling without an implication between them."
+    },
+    "Q_IDENTIFY": {
+      "kind": "question",
+      "title": "Separating representation from learning with λ, ρ and ω",
+      "text": "How can we estimate the information, endpoint and additional optimization rates independently? Which matched witness and lower bounds can distinguish hard to represent from hard to learn?"
+    },
+    "Q_UNIVERSAL": {
+      "kind": "question",
+      "title": "Does the RO gap drive neural scaling?",
+      "text": "Positive gap examples establish possibility in restricted models. How much of real scaling, if any, comes from overhead growing faster than representation? Distinguish an exponent effect from a finite-size shift."
+    },
+    "I_LANG": {
+      "kind": "idea",
+      "title": "Controlled synthetic language families",
+      "text": "Proposed next theory question. Can language families vary information decay, endpoint cost and additional peak cost independently? Cases A through D are targets for comparison only. Their realization is open. No experiments have been run."
+    }
+  },
+  "papers": {
+    "P_YANG": {
+      "title": "Yang et al. · Breaking the Softmax Bottleneck: A High-Rank RNN Language Model",
+      "url": "https://arxiv.org/abs/1711.03953"
+    },
+    "P_BAHRI": {
+      "title": "Bahri et al. · Explaining Neural Scaling Laws",
+      "url": "https://arxiv.org/abs/2102.06701"
+    },
+    "P_MICHAUD": {
+      "title": "Michaud et al. · The Quantization Model of Neural Scaling",
+      "url": "https://arxiv.org/abs/2303.13506"
+    },
+    "P_BORDELON": {
+      "title": "Bordelon et al. · How Feature Learning Can Improve Neural Scaling Laws",
+      "url": "https://arxiv.org/abs/2409.17858"
+    },
+    "P_CAGNETTA": {
+      "title": "Cagnetta et al. · Deriving Neural Scaling Laws from the statistics of natural language",
+      "url": "https://arxiv.org/abs/2602.07488v3"
+    },
+    "P_VOLKOVA": {
+      "title": "Volkova et al. · Towards Robust Scaling Laws for Optimizers",
+      "url": "https://arxiv.org/abs/2602.07712"
+    },
+    "P_WANG": {
+      "title": "Wang et al. · Smooth Scaling Laws Hide Stepwise Token Learning",
+      "url": "https://arxiv.org/abs/2606.29858"
+    }
+  },
+  "links": [
+    {
+      "source": "P_YANG",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "External citation pointer for the corresponding entry in the reading list."
+    },
+    {
+      "source": "P_BAHRI",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "External citation pointer for the corresponding entry in the reading list."
+    },
+    {
+      "source": "P_MICHAUD",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "External citation pointer for the corresponding entry in the reading list."
+    },
+    {
+      "source": "P_BORDELON",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "External citation pointer for the corresponding entry in the reading list."
+    },
+    {
+      "source": "P_CAGNETTA",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "External citation pointer for the corresponding entry in the reading list."
+    },
+    {
+      "source": "P_VOLKOVA",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "External citation pointer for the corresponding entry in the reading list."
+    },
+    {
+      "source": "P_WANG",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "External citation pointer for the corresponding entry in the reading list."
+    },
+    {
+      "source": "S_BIB",
+      "target": "S_PAPERS",
+      "relation": "related",
+      "reason": "Machine-readable and narrative bibliography cover the same seven identifiers."
+    },
+    {
+      "source": "S_IDENTIFY",
+      "target": "C_WITNESS",
+      "relation": "supports",
+      "reason": "The note gives both sides of the witness inequality and the meaning of a lower certificate."
+    },
+    {
+      "source": "S_IDENTIFY",
+      "target": "C_READOUT",
+      "relation": "supports",
+      "reason": "See the centered-logit factorization, SVD residual and balanced sign example."
+    },
+    {
+      "source": "S_IDENTIFY",
+      "target": "C_RATES",
+      "relation": "supports",
+      "reason": "See the matched thresholds, reference entropy and uncertainty requirements."
+    },
+    {
+      "source": "S_SCALING",
+      "target": "C_SLOPE",
+      "relation": "supports",
+      "reason": "The additive cost derivation states the assumptions explicitly."
+    },
+    {
+      "source": "S_SCALING",
+      "target": "C_AMBIGUITY",
+      "relation": "supports",
+      "reason": "The four illustrative triples isolate the non-identification problem."
+    },
+    {
+      "source": "S_SCALING",
+      "target": "C_MULTIPLIER",
+      "relation": "supports",
+      "reason": "The two inverse curves give a sandwich for the loss."
+    },
+    {
+      "source": "S_HEAD",
+      "target": "C_ESCAPE",
+      "relation": "supports",
+      "reason": "The factor gradients and the rank-one perturbation calculation are retained."
+    },
+    {
+      "source": "S_HEAD",
+      "target": "C_RETURN",
+      "relation": "supports",
+      "reason": "The note gives a refactorization and separates gate and signed KKT conditions."
+    },
+    {
+      "source": "S_CURVATURE",
+      "target": "C_HESSIAN",
+      "relation": "supports",
+      "reason": "See the local contraction and endpoint chord estimates."
+    },
+    {
+      "source": "S_RANK",
+      "target": "C_TRAP",
+      "relation": "supports",
+      "reason": "The note retains the quadratic expansion, unique optimizer and equality case."
+    },
+    {
+      "source": "S_RANK",
+      "target": "C_BARRIER",
+      "relation": "supports",
+      "reason": "The midpoint crossing and diagonal-dominance argument supply the obstruction."
+    },
+    {
+      "source": "S_RANK",
+      "target": "C_LOCAL",
+      "relation": "supports",
+      "reason": "The polynomial construction retains identical endpoint derivatives and different middle constraints."
+    },
+    {
+      "source": "S_GRAPH",
+      "target": "C_GRAPH",
+      "relation": "supports",
+      "reason": "The hard constraint model and conditional random graph benchmark are separate subsections."
+    },
+    {
+      "source": "S_GRAPH",
+      "target": "C_SOFT",
+      "relation": "supports",
+      "reason": "The donor schedule offsets the penalty pointwise."
+    },
+    {
+      "source": "S_TRAINING",
+      "target": "C_THIRD",
+      "relation": "supports",
+      "reason": "The closing section makes the two budget assumptions explicit."
+    },
+    {
+      "source": "S_PAPERS",
+      "target": "C_GAMMA",
+      "relation": "supports",
+      "reason": "The bibliography identifies the version, the context-loss fit and the precision limits."
+    },
+    {
+      "source": "P_CAGNETTA",
+      "target": "C_GAMMA",
+      "relation": "supports",
+      "reason": "The linked v3 HTML was checked at S4.F2, S4.E11 and S4.E12. The publisher page is external."
+    },
+    {
+      "source": "C_RATES",
+      "target": "C_SLOPE",
+      "relation": "derives",
+      "reason": "The proposed exponent uses the operational rates plus separate affordability and additive assumptions."
+    },
+    {
+      "source": "C_SLOPE",
+      "target": "C_AMBIGUITY",
+      "relation": "derives",
+      "reason": "Substituting cases C and D gives the same exponent in this model."
+    },
+    {
+      "source": "C_ESCAPE",
+      "target": "C_RETURN",
+      "relation": "related",
+      "reason": "Escape and endpoint compression have separate requirements."
+    },
+    {
+      "source": "C_RETURN",
+      "target": "C_TRAP",
+      "relation": "related",
+      "reason": "The signed crossing is illustrated by the parameter τ."
+    },
+    {
+      "source": "C_HESSIAN",
+      "target": "C_LOCAL",
+      "relation": "related",
+      "reason": "The impossibility example contrasts finite local information with control on a route."
+    },
+    {
+      "source": "C_BARRIER",
+      "target": "C_GRAPH",
+      "relation": "related",
+      "reason": "The multi-swap construction extends the anchor examples."
+    },
+    {
+      "source": "C_GRAPH",
+      "target": "C_SOFT",
+      "relation": "related",
+      "reason": "Reversibility and soft penalties alter the graph prediction."
+    },
+    {
+      "source": "C_MULTIPLIER",
+      "target": "C_GRAPH",
+      "relation": "related",
+      "reason": "A rank multiplier bound and a critical budget tail concern different variables."
+    },
+    {
+      "source": "C_READOUT",
+      "target": "C_WITNESS",
+      "relation": "related",
+      "reason": "The finite-table model supplies an explicit representational test."
+    },
+    {
+      "source": "C_RATES",
+      "target": "C_GAMMA",
+      "relation": "related",
+      "reason": "The external exponent uses a specific fitting protocol."
+    },
+    {
+      "source": "P_YANG",
+      "target": "C_READOUT",
+      "relation": "related",
+      "reason": "Background on rank restrictions on a shared softmax output."
+    },
+    {
+      "source": "P_BAHRI",
+      "target": "C_SLOPE",
+      "relation": "related",
+      "reason": "Alternative variance and resolution regimes."
+    },
+    {
+      "source": "P_BORDELON",
+      "target": "C_SLOPE",
+      "relation": "related",
+      "reason": "Solvable feature learning theory for comparison."
+    },
+    {
+      "source": "P_MICHAUD",
+      "target": "S_SCALING",
+      "relation": "related",
+      "reason": "Background on the skill interpretation."
+    },
+    {
+      "source": "P_VOLKOVA",
+      "target": "C_WITNESS",
+      "relation": "related",
+      "reason": "Optimizer choice affects interpretation of a trained result."
+    },
+    {
+      "source": "P_WANG",
+      "target": "S_SCALING",
+      "relation": "related",
+      "reason": "Token-level learning events and aggregate scaling."
+    },
+    {
+      "source": "S_TRAINING",
+      "target": "A_TRAIN",
+      "relation": "based_on",
+      "reason": "The derivation and budget limitations are preserved here."
+    },
+    {
+      "source": "A_TRAIN",
+      "target": "C_THIRD",
+      "relation": "related",
+      "reason": "These assumptions motivated revisiting the value of the training proposal."
+    },
+    {
+      "source": "C_AMBIGUITY",
+      "target": "A_CURVE",
+      "relation": "based_on",
+      "reason": "Equal predicted exponents have distinct decompositions."
+    },
+    {
+      "source": "S_DECISIONS",
+      "target": "I_HYP",
+      "relation": "based_on",
+      "reason": "The history preserves three distinct compression hypotheses."
+    },
+    {
+      "source": "C_WITNESS",
+      "target": "Q_IDENTIFY",
+      "relation": "related",
+      "reason": "A candidate diagnostic for a trained solution."
+    },
+    {
+      "source": "C_RATES",
+      "target": "Q_IDENTIFY",
+      "relation": "related",
+      "reason": "Doubling ratios depend on different observables."
+    },
+    {
+      "source": "Q_UNIVERSAL",
+      "target": "C_MULTIPLIER",
+      "relation": "related",
+      "reason": "A bounded multiplier is one conditional regime."
+    },
+    {
+      "source": "Q_UNIVERSAL",
+      "target": "C_SLOPE",
+      "relation": "related",
+      "reason": "The proposed exponent is one possible account."
+    },
+    {
+      "source": "S_SCALING",
+      "target": "I_LANG",
+      "relation": "based_on",
+      "reason": "The tabulated cases give proposed contrasts, not instantiated languages."
+    },
+    {
+      "source": "I_LANG",
+      "target": "Q_IDENTIFY",
+      "relation": "related",
+      "reason": "Possible next direction for further work."
+    }
+  ]
+}
