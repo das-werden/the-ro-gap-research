@@ -1,0 +1,10 @@
+# Private research workspace and caches
+.pika-research/
+**/.pika-research/
+.local/
+.env
+.env.*
+__pycache__/
+*.sqlite*
+*.log
+.DS_Store
